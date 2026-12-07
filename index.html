@@ -59,6 +59,9 @@
     border-radius: 12px; font-weight: 700; font-size: 14px;
   }
   .dl:hover, .dl:focus { background: #000; }
+  .app.off { opacity: .6; }
+  .app.off .app-name { color: var(--ink-2); }
+  .dl.off, .dl.off:hover { background: #ded8d5; color: #6a6462; cursor: not-allowed; }
   .dl .size { font-weight: 400; font-size: 12px; color: rgba(255,255,255,.66); }
   ol { padding-inline-start: 20px; margin: 0; }
   ol li { margin-bottom: 10px; }
@@ -87,13 +90,34 @@
 
     <h1>تطبيقات GOI</h1>
     <p class="fact">آخر نسخة: 7 ديسمبر 2026</p>
-    <p class="intro">موديول Xposed لواجهة XOS من ترانسشن. نزّله، وفعّله بعد التركيب.</p>
+    <p class="intro">وحدات Xposed لواجهة XOS من ترانسشن. نزّل النسخة اللي على نظامك، وفعّلها بعد التركيب.</p>
 
     <h2>التحميل</h2>
 
-    <div class="note"><strong>التطبيقات التانية موقوفة مؤقتاً</strong>XOS UI 16 وXOS UI 15 وLive Photo هيرجعوا أول ما ياخدوا نفس التحديث. Smart Panel بس اللي متاح دلوقتي.</div>
+    <div class="note"><strong>التطبيقات التانية مغلقة للصيانة مؤقتاً</strong>XOS UI 16 وXOS UI 15 وLive Photo هيرجعوا أول ما ياخدوا نفس التحديث. Smart Panel بس اللي بيتحمّل دلوقتي.</div>
 
     <div class="apps">
+
+      <article class="app off">
+        <div class="app-top"><span class="app-name">XOS UI 16</span><span class="tag">XOS 16</span></div>
+        <p class="app-desc">تخلي مركز التحكم والإشعارات بشكل آيفون: بيل الصوت والإضاءة، زجاج، أنيميشن، وتكديس الإشعارات.</p>
+        <p class="meta">الإصدار <bdi>1.44</bdi> · الحزمة <bdi>com.goi.iosui</bdi><br>النطاق <bdi>com.android.systemui</bdi></p>
+        <span class="dl off" aria-disabled="true">مغلق للصيانة</span>
+      </article>
+
+      <article class="app off">
+        <div class="app-top"><span class="app-name">GOI Live Photo</span><span class="tag">كاميرا ترانسشن</span></div>
+        <p class="app-desc">تضيف Live Photo لكاميرا ترانسشن، مع واجهة GOI ومفاتيح لمميزات مخفية في الكاميرا.</p>
+        <p class="meta">الإصدار <bdi>0.59</bdi> · الحزمة <bdi>com.goi.livecam</bdi><br>النطاق <bdi>com.transsion.camera</bdi></p>
+        <span class="dl off" aria-disabled="true">مغلق للصيانة</span>
+      </article>
+
+      <article class="app off">
+        <div class="app-top"><span class="app-name">XOS UI 15</span><span class="tag">XOS 15</span></div>
+        <p class="app-desc">نفس شكل XOS UI 16، بس لنسخة XOS 15.</p>
+        <p class="meta">الإصدار <bdi>15.0.67</bdi> · الحزمة <bdi>com.goi.iosui15</bdi><br>النطاق <bdi>com.android.systemui</bdi></p>
+        <span class="dl off" aria-disabled="true">مغلق للصيانة</span>
+      </article>
 
       <article class="app">
         <div class="app-top"><span class="app-name">GOI Smart Panel</span><span class="tag">XOS 16</span></div>
@@ -118,10 +142,10 @@
       لو مسحت بيانات التطبيق أو عملت إعادة تثبيت من الأول، رقم الجهاز ومفتاح التفعيل بيتمسحوا وهتحتاج كود جديد.
     </div>
 
-    <p>التطبيق بيشتغل بكود تفعيل واحد للجهاز، ومتوقّع بمفتاح GOI الأصلي، فالتحديث بيركب فوق النسخة القديمة. محتاج روت و<bdi>LSPosed</bdi>.</p>
+    <p>كل التطبيقات بتشتغل بكود تفعيل واحد للجهاز، وكلها متوقّعة بنفس مفتاح GOI الأصلي، فالتحديث بيركب فوق النسخة القديمة. محتاجة روت و<bdi>LSPosed</bdi>.</p>
     <p>لو محتاج كود تفعيل أو عندك مشكلة، اسأل في <a href="https://chat.whatsapp.com/EiDoYuItQCOFQwh2EeuNhV">جروب GOI على واتساب</a>.</p>
 
-    <p class="footer">النسخة دي محدّثة 7 ديسمبر 2026، والملف متوقّع بمفتاح GOI الأصلي. التطبيقات لواجهة XOS من ترانسشن بس.</p>
+    <p class="footer">النسخ دي محدّثة 7 ديسمبر 2026، وكل ملف متوقّع بمفتاح GOI الأصلي. التطبيقات لواجهة XOS من ترانسشن بس.</p>
   </main>
 </div>
 </body>
